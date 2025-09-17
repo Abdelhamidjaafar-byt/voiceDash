@@ -18,4 +18,4 @@ git clone https://github.com/Abdelhamidjaafar-byt/voiceDash.git
         npm install 
 ## 3. Start Development Server 
 
-npm run dev
+        npm run dev
